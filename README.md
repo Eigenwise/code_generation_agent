@@ -1,6 +1,6 @@
 # Code Generation Agent Demo
 
-A practical demo accompanying the article ["Create Your Own Sandboxed Code Generation Agent in Minutes"](https://medium.com/ai-advances/create-your-own-sandboxed-code-generation-agent-in-minutes-1603ae695f16?sk=d8ee2dabfbdc69a877caa50ae29ff61e) showing how to build your own code generation agent that actually executes the code it writes. Built with [Atomic Agents](https://github.com/KennyVaneetvelde/atomic-agents) and [Cohere Terrarium](https://github.com/cohere-ai/cohere-terrarium).
+A practical demo accompanying the article ["Create Your Own Sandboxed Code Generation Agent in Minutes"](https://medium.com/ai-advances/create-your-own-sandboxed-code-generation-agent-in-minutes-1603ae695f16?sk=d8ee2dabfbdc69a877caa50ae29ff61e) showing how to build your own code generation agent that actually executes the code it writes. Built with [Atomic Agents](https://github.com/Eigenwise/atomic-agents) and [Cohere Terrarium](https://github.com/cohere-ai/cohere-terrarium).
 
 ## What's This?
 
